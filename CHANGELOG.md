@@ -1,8 +1,8 @@
 ## 1.5.1
 
-- Downgrade `analysis_options_deprecated_plugins` to `info` in `v2` rulesets so
-legacy analyzer plugins (e.g. `over_react`) no longer produce a warning that
-breaks analysis on newer Dart SDKs.
+- Downgrade `analysis_options_deprecated_plugins` to `info` in `v1` and `v2`
+rulesets so legacy analyzer plugins (e.g. `over_react`) no longer produce a
+warning that breaks analysis on newer Dart SDKs.
 
 ## 1.4.2
 
