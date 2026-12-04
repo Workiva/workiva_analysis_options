@@ -1,3 +1,9 @@
+## 1.5.1
+
+- Downgrade `analysis_options_deprecated_plugins` to `info` in `v2` rulesets so
+legacy analyzer plugins (e.g. `over_react`) no longer produce a warning that
+breaks analysis on newer Dart SDKs.
+
 ## 1.4.2
 
 - remove reference to a hint that was removed in Dart 3 `can_be_null_after_null_aware`
