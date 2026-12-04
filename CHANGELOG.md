@@ -3,6 +3,9 @@
 - Downgrade `analysis_options_deprecated_plugins` to `info` in `v1` and `v2`
 rulesets so legacy analyzer plugins (e.g. `over_react`) no longer produce a
 warning that breaks analysis on newer Dart SDKs.
+- Raise the SDK constraint to `>=3.13.2`, since the `analysis_options_deprecated_plugins`
+diagnostic name is unknown to older SDKs and would otherwise surface as
+`included_file_warning`.
 
 ## 1.4.2
 
