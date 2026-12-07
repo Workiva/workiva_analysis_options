@@ -62,6 +62,11 @@
 
 analyzer:
   errors:
+    # Legacy analyzer plugins (e.g. over_react) trigger this diagnostic. `hint` is not a
+    # valid severity, so `info` is the lowest level that is still reported. Remove this
+    # once the plugins in use ship with the new plugin system.
+    analysis_options_deprecated_plugins: info
+
     # Promote some builtin hints to warnings:
     dead_code: warning
     duplicate_hidden_name: warning
